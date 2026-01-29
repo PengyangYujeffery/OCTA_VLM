@@ -1,0 +1,254 @@
+[
+  {
+    "original_question": "What is the FAZ area?",
+    "variant_question": "Can you provide the measurement of the foveal avascular zone?",
+    "category": "faz_quantitative",
+    "category_name": "FAZ Quantitative",
+    "is_impossible": false,
+    "formality": "clinical",
+    "expected_answer_type": "faz_quantitative"
+  },
+  {
+    "original_question": "What is the FAZ area?",
+    "variant_question": "How does the area of the FAZ compare to normal values?",
+    "category": "faz_quantitative",
+    "category_name": "FAZ Quantitative",
+    "is_impossible": false,
+    "formality": "neutral",
+    "expected_answer_type": "faz_quantitative"
+  },
+  {
+    "original_question": "What is the FAZ area?",
+    "variant_question": "Please indicate the area of the foveal avascular zone present in this scan.",
+    "category": "faz_quantitative",
+    "category_name": "FAZ Quantitative",
+    "is_impossible": false,
+    "formality": "clinical",
+    "expected_answer_type": "faz_quantitative"
+  },
+  {
+    "original_question": "What is the FAZ perimeter?",
+    "variant_question": "Can you provide the measurement of the FAZ boundary?",
+    "category": "faz_quantitative",
+    "category_name": "FAZ Quantitative",
+    "is_impossible": false,
+    "formality": "clinical",
+    "expected_answer_type": "faz_quantitative"
+  },
+  {
+    "original_question": "What is the FAZ perimeter?",
+    "variant_question": "Please specify the circumference of the FAZ.",
+    "category": "faz_quantitative",
+    "category_name": "FAZ Quantitative",
+    "is_impossible": false,
+    "formality": "neutral",
+    "expected_answer_type": "faz_quantitative"
+  },
+  {
+    "original_question": "What is the FAZ perimeter?",
+    "variant_question": "How does the perimeter of the FAZ compare to normal values?",
+    "category": "faz_quantitative",
+    "category_name": "FAZ Quantitative",
+    "is_impossible": false,
+    "formality": "clinical",
+    "expected_answer_type": "faz_quantitative"
+  },
+  {
+    "original_question": "What is the FAZ circularity?",
+    "variant_question": "Can you provide the circularity measurement of the FAZ?",
+    "category": "faz_quantitative",
+    "category_name": "FAZ Quantitative",
+    "is_impossible": false,
+    "formality": "clinical",
+    "expected_answer_type": "faz_quantitative"
+  },
+  {
+    "original_question": "What is the FAZ circularity?",
+    "variant_question": "Please determine the circularity ratio of the FAZ.",
+    "category": "faz_quantitative",
+    "category_name": "FAZ Quantitative",
+    "is_impossible": false,
+    "formality": "request",
+    "expected_answer_type": "faz_quantitative"
+  },
+  {
+    "original_question": "What is the FAZ circularity?",
+    "variant_question": "How does the circularity of the foveal avascular zone compare to normal values?",
+    "category": "faz_quantitative",
+    "category_name": "FAZ Quantitative",
+    "is_impossible": false,
+    "formality": "comparison",
+    "expected_answer_type": "faz_quantitative"
+  },
+  {
+    "original_question": "What is the overall vessel density?",
+    "variant_question": "Can you provide the measurement of the total vascular density?",
+    "category": "vessel_density",
+    "category_name": "Vessel Density",
+    "is_impossible": false,
+    "formality": "clinical",
+    "expected_answer_type": "vessel_density"
+  },
+  {
+    "original_question": "What is the overall vessel density?",
+    "variant_question": "How would you quantify the overall vascular network density here?",
+    "category": "vessel_density",
+    "category_name": "Vessel Density",
+    "is_impossible": false,
+    "formality": "formal",
+    "expected_answer_type": "vessel_density"
+  },
+  {
+    "original_question": "What is the parafoveal vessel density?",
+    "variant_question": "Please indicate the level of vessel density found in the area surrounding the fovea.",
+    "category": "vessel_density",
+    "category_name": "Vessel Density",
+    "is_impossible": false,
+    "formality": "formal",
+    "expected_answer_type": "vessel_density"
+  },
+  {
+    "original_question": "Describe the vessel density distribution.",
+    "variant_question": "Could you provide an analysis of the distribution of vessel density?",
+    "category": "vessel_density",
+    "category_name": "Vessel Density",
+    "is_impossible": false,
+    "formality": "clinical",
+    "expected_answer_type": "vessel_density"
+  },
+  {
+    "original_question": "Describe the vessel density distribution.",
+    "variant_question": "What can you tell me about how vessel density is distributed?",
+    "category": "vessel_density",
+    "category_name": "Vessel Density",
+    "is_impossible": false,
+    "formality": "neutral",
+    "expected_answer_type": "vessel_density"
+  },
+  {
+    "original_question": "Are there signs of diabetic retinopathy?",
+    "variant_question": "Can you assess whether diabetic retinopathy is observable in this OCTA image?",
+    "category": "clinical_assessment",
+    "category_name": "Clinical Assessment",
+    "is_impossible": false,
+    "formality": "neutral",
+    "expected_answer_type": "clinical_assessment"
+  },
+  {
+    "original_question": "Are there signs of diabetic retinopathy?",
+    "variant_question": "What indications of diabetic retinopathy can be found in this retinal scan?",
+    "category": "clinical_assessment",
+    "category_name": "Clinical Assessment",
+    "is_impossible": false,
+    "formality": "clinical",
+    "expected_answer_type": "clinical_assessment"
+  },
+  {
+    "original_question": "Is there capillary dropout?",
+    "variant_question": "Can you identify any areas of capillary loss?",
+    "category": "clinical_assessment",
+    "category_name": "Clinical Assessment",
+    "is_impossible": false,
+    "formality": "clinical",
+    "expected_answer_type": "clinical_assessment"
+  },
+  {
+    "original_question": "Is there capillary dropout?",
+    "variant_question": "Are there regions where capillaries appear to be missing?",
+    "category": "clinical_assessment",
+    "category_name": "Clinical Assessment",
+    "is_impossible": false,
+    "formality": "neutral",
+    "expected_answer_type": "clinical_assessment"
+  },
+  {
+    "original_question": "Are there microaneurysms visible?",
+    "variant_question": "Can you identify any microaneurysms in the image?",
+    "category": "clinical_assessment",
+    "category_name": "Clinical Assessment",
+    "is_impossible": false,
+    "formality": "clinical",
+    "expected_answer_type": "clinical_assessment"
+  },
+  {
+    "original_question": "Are there microaneurysms visible?",
+    "variant_question": "Do you see any signs of microaneurysms present?",
+    "category": "clinical_assessment",
+    "category_name": "Clinical Assessment",
+    "is_impossible": false,
+    "formality": "neutral",
+    "expected_answer_type": "clinical_assessment"
+  },
+  {
+    "original_question": "Are there microaneurysms visible?",
+    "variant_question": "Could you check for the presence of microaneurysms?",
+    "category": "clinical_assessment",
+    "category_name": "Clinical Assessment",
+    "is_impossible": false,
+    "formality": "neutral",
+    "expected_answer_type": "clinical_assessment"
+  },
+  {
+    "original_question": "What is the overall image quality?",
+    "variant_question": "How would you assess the quality of this OCTA image?",
+    "category": "general_description",
+    "category_name": "General Description",
+    "is_impossible": false,
+    "formality": "clinical",
+    "expected_answer_type": "general_description"
+  },
+  {
+    "original_question": "What is the overall image quality?",
+    "variant_question": "Can you evaluate the overall quality of this retinal imaging?",
+    "category": "general_description",
+    "category_name": "General Description",
+    "is_impossible": false,
+    "formality": "neutral",
+    "expected_answer_type": "general_description"
+  },
+  {
+    "original_question": "What is the overall image quality?",
+    "variant_question": "In your opinion, how does this image quality measure up?",
+    "category": "general_description",
+    "category_name": "General Description",
+    "is_impossible": false,
+    "formality": "informal",
+    "expected_answer_type": "general_description"
+  },
+  {
+    "original_question": "Describe the vascular pattern.",
+    "variant_question": "Can you provide an overview of the blood vessel layout?",
+    "category": "general_description",
+    "category_name": "General Description",
+    "is_impossible": false,
+    "formality": "clinical",
+    "expected_answer_type": "general_description"
+  },
+  {
+    "original_question": "Describe the vascular pattern.",
+    "variant_question": "What can you tell me about the pattern of blood vessels observed?",
+    "category": "general_description",
+    "category_name": "General Description",
+    "is_impossible": false,
+    "formality": "neutral",
+    "expected_answer_type": "general_description"
+  },
+  {
+    "original_question": "Is the FAZ area within normal range?",
+    "variant_question": "Could you confirm if the FAZ dimension is considered typical?",
+    "category": "comparative",
+    "category_name": "Comparative Analysis",
+    "is_impossible": false,
+    "formality": "neutral",
+    "expected_answer_type": "comparative"
+  },
+  {
+    "original_question": "Is the FAZ area within normal range?",
+    "variant_question": "Is the size of the foveal avascular zone normal when compared to established standards?",
+    "category": "comparative",
+    "category_name": "Comparative Analysis",
+    "is_impossible": false,
+    "formality": "comparative",
+    "expected_answer_type": "comparative"
+  }
+]

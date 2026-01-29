@@ -1,0 +1,85 @@
+{
+  "manifest": {
+    "total_samples": 500,
+    "columns": [
+      "sid",
+      "subset",
+      "split",
+      "faz2d",
+      "faz3d",
+      "layers",
+      "artery",
+      "vein",
+      "capillary",
+      "large_vessel",
+      "proj_octa_ilm_opl",
+      "proj_octa_full",
+      "proj_octa_opl_bm",
+      "proj_oct_ilm_opl",
+      "proj_oct_full",
+      "proj_oct_opl_bm",
+      "proj",
+      "octa_stack",
+      "depth",
+      "height",
+      "width"
+    ],
+    "split_distribution": {
+      "train": 380,
+      "test": 100,
+      "val": 20
+    },
+    "subset_distribution": {
+      "OCTA_6mm": 300,
+      "OCTA_3mm": 200
+    },
+    "patient_analysis": {
+      "warning": "No patient_id column, assuming sid=patient",
+      "sid_to_patient": "assumed_1_to_1"
+    },
+    "unique_sids": 500
+  },
+  "qa_data": {
+    "files": {
+      "train": {
+        "total_qa": 35896,
+        "unique_templates": 125,
+        "templates_sample": [
+          "what does the faz represent and why do we measure it?",
+          "what is the overall vessel density percentage?",
+          "compare these findings to reference values.",
+          "what medication is the patient currently taking?",
+          "what follow-up would you recommend based on these findings?"
+        ]
+      },
+      "val": {
+        "total_qa": 1900,
+        "unique_templates": 122,
+        "templates_sample": [
+          "what does the faz represent and why do we measure it?",
+          "what is the overall vessel density percentage?",
+          "compare these findings to reference values.",
+          "what medication is the patient currently taking?",
+          "what follow-up would you recommend based on these findings?"
+        ]
+      },
+      "test": {
+        "total_qa": 9500,
+        "unique_templates": 125,
+        "templates_sample": [
+          "what does the faz represent and why do we measure it?",
+          "what is the overall vessel density percentage?",
+          "compare these findings to reference values.",
+          "what medication is the patient currently taking?",
+          "what follow-up would you recommend based on these findings?"
+        ]
+      }
+    },
+    "template_overlap": {
+      "train_templates": 125,
+      "test_templates": 125,
+      "overlap_count": 125,
+      "overlap_rate": 1.0
+    }
+  }
+}

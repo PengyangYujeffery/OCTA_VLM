@@ -1,0 +1,89 @@
+# OCTA-VLM 训练配置
+
+# ============ 模型配置 ============
+model:
+  base_model: "Qwen/Qwen2-VL-2B-Instruct"
+  
+  # LoRA配置
+  lora:
+    r: 16                    # LoRA秩 (越大越强但参数越多)
+    alpha: 32                # 缩放因子
+    dropout: 0.05            # dropout率
+    target_modules:
+      - "q_proj"
+      - "k_proj"
+      - "v_proj"
+      - "o_proj"
+      - "gate_proj"
+      - "up_proj"
+      - "down_proj"
+  
+  # 冻结策略
+  freeze:
+    vision_encoder: true     # 冻结视觉编码器
+    llm_embed: true          # 冻结embedding层
+
+# ============ 数据配置 ============
+data:
+  train_json: "data/octa_qa_train.json"
+  val_json: "data/octa_qa_val.json"
+  test_json: "data/octa_qa_test.json"
+  
+  max_length: 512            # 最大token长度
+  image_size: 384            # 图像大小
+  
+  # 数据增强
+  augmentation:
+    enabled: true
+    horizontal_flip: true
+    rotation_range: 10
+
+# ============ 训练配置 ============
+training:
+  num_epochs: 10
+  batch_size: 2              # 根据显存调整
+  gradient_accumulation: 4   # 有效batch_size = 2 * 4 = 8
+  
+  # 优化器
+  optimizer:
+    type: "adamw"
+    learning_rate: 2.0e-4
+    weight_decay: 0.01
+    betas: [0.9, 0.999]
+  
+  # 学习率调度
+  scheduler:
+    type: "cosine"
+    warmup_ratio: 0.1
+  
+  # 梯度
+  max_grad_norm: 1.0
+  
+  # 混合精度
+  fp16: true
+  
+  # 日志和保存
+  log_steps: 50
+  save_epochs: 2
+  
+  # 随机种子
+  seed: 42
+
+# ============ 评估配置 ============
+evaluation:
+  metrics:
+    - "bleu"
+    - "rouge"
+    - "clinical_accuracy"
+  
+  # 生成参数
+  generation:
+    max_new_tokens: 256
+    temperature: 0.1
+    do_sample: false
+
+# ============ 输出配置 ============
+output:
+  dir: "outputs/octa_vlm"
+  save_best: true
+  save_last: true
